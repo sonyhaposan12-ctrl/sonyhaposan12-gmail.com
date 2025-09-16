@@ -1,0 +1,5 @@
+{
+  "name": "School Information Management System",
+  "description": "A comprehensive dashboard to manage students, teachers, and courses in a school. It provides functionalities for viewing, adding, editing, and deleting records, presented in a clean and modern user interface.",
+  "requestFramePermissions": []
+}
